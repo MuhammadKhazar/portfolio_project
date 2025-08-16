@@ -1,0 +1,49 @@
+{% extends 'base2.html' %}
+{% block title %} Tools {% endblock title %}
+
+{% block toolsactive %}
+menu-active
+{% endblock toolsactive %}
+
+{% block body %}
+{% load static %}
+
+<!-- Hero Section -->
+<section id="intro" style="background: url('/static/img/bg/tools.jpg') top center;
+  width: 100%; height: 100vh; background-size: cover; overflow: hidden; position: relative;">
+  
+  <div class="intro-container wow fadeIn">
+    <h1 class="mb-4 pb-0"><br><span>My Tools</span></h1>
+    <p class="mb-4 pb-0">Here are some of the technologies and tools I use!</p>
+  </div>
+</section>
+
+<!-- Tools Section -->
+<div class="container py-5">
+  <h2 class="text-center mb-4">Technologies & Tools</h2>
+  <hr>
+  <div class="row text-center">
+    <div class="col-md-4 mb-4">
+      <img src="{% static 'img/tools/python.svg' %}" alt="Python" class="img-fluid" style="max-height:120px;">
+      <h5 class="mt-2">Python</h5>
+    </div>
+    <div class="col-md-4 mb-4">
+      <img src="{% static 'img/tools/django.svg' %}" alt="Django" class="img-fluid" style="max-height:120px;">
+      <h5 class="mt-2">Django</h5>
+    </div>
+    <div class="col-md-4 mb-4">
+      <img src="{% static 'img/tools/github.svg' %}" alt="GitHub" class="img-fluid" style="max-height:120px;">
+      <h5 class="mt-2">Git & GitHub</h5>
+    </div>
+    <div class="col-md-4 mb-4">
+      <img src="{% static 'img/tools/docker.svg' %}" alt="Docker" class="img-fluid" style="max-height:120px;">
+      <h5 class="mt-2">Docker</h5>
+    </div>
+    <div class="col-md-4 mb-4">
+      <img src="{% static 'img/tools/vscode.svg' %}" alt="VS Code" class="img-fluid" style="max-height:120px;">
+      <h5 class="mt-2">VS Code</h5>
+    </div>
+  </div>
+</div>
+
+{% endblock body %}

@@ -1,0 +1,66 @@
+{% extends 'base2.html' %}
+{% block title %} Blogs {% endblock title %}
+
+{% block blogsactive %}
+menu-active
+{% endblock blogsactive %}
+
+{% block body %}
+{% load static %}
+
+<!-- Hero Section -->
+<section id="intro" style="background: url('/static/img/bg/blogs.jpg') top center;
+  width: 100%; height: 100vh; background-size: cover; overflow: hidden; position: relative;">
+  
+  <div class="intro-container wow fadeIn">
+    <h1 class="mb-4 pb-0"><br><span>My Blogs</span></h1>
+    <p class="mb-4 pb-0">Read my thoughts and tutorials on technology & development!</p>
+  </div>
+</section>
+
+<!-- Blogs Section -->
+<div class="container py-5">
+  <h2 class="text-center mb-4">Latest Blog Posts</h2>
+  <hr>
+  <div class="row">
+
+    <!-- Blog Card 1 -->
+    <div class="col-md-4 mb-4">
+      <div class="card shadow-lg h-100">
+        <img src="{% static 'img/blogs/python_blog.jpg' %}" class="card-img-top" alt="Python Blog">
+        <div class="card-body">
+          <h5 class="card-title">Getting Started with Python</h5>
+          <p class="card-text">A beginner-friendly introduction to Python programming.</p>
+          <a href="#" class="btn btn-primary">Read More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Blog Card 2 -->
+    <div class="col-md-4 mb-4">
+      <div class="card shadow-lg h-100">
+        <img src="{% static 'img/blogs/django_blog.jpg' %}" class="card-img-top" alt="Django Blog">
+        <div class="card-body">
+          <h5 class="card-title">Building Websites with Django</h5>
+          <p class="card-text">Step-by-step guide on creating web apps using Django.</p>
+          <a href="#" class="btn btn-primary">Read More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Blog Card 3 -->
+    <div class="col-md-4 mb-4">
+      <div class="card shadow-lg h-100">
+        <img src="{% static 'img/blogs/devops_blog.jpg' %}" class="card-img-top" alt="DevOps Blog">
+        <div class="card-body">
+          <h5 class="card-title">Introduction to DevOps</h5>
+          <p class="card-text">Learn the basics of CI/CD, Docker, and automation.</p>
+          <a href="#" class="btn btn-primary">Read More</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+{% endblock body %}
